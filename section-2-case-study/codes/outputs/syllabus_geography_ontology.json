@@ -1,0 +1,35 @@
+[
+  {
+    "id": "C1_T1.3_1",
+    "cluster": "C1",
+    "topic_id": "1.3",
+    "topic_name": "Geographical Methods",
+    "text": "Fieldwork methods including sampling, questionnaire design, and data interpretation.",
+    "aos": [
+      "AO1",
+      "AO2"
+    ],
+    "keywords": [
+      "fieldwork",
+      "sampling",
+      "questionnaire",
+      "Gallop Extension"
+    ]
+  },
+  {
+    "id": "C2_T2.1_1",
+    "cluster": "C2",
+    "topic_id": "2.1",
+    "topic_name": "Tourism Activity",
+    "text": "Tourist arrivals, factors influencing growth in tourism, destination life cycle.",
+    "aos": [
+      "AO1",
+      "AO2"
+    ],
+    "keywords": [
+      "tourism",
+      "tourist",
+      "destination"
+    ]
+  }
+]

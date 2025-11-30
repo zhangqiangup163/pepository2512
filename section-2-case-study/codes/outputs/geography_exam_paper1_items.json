@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P1_Q1_a_i",
+    "paper": "P1",
+    "question_no": "1",
+    "part_label": "a(i)",
+    "text": "Describe one advantage of stratified sampling for this fieldwork investigation.",
+    "marks": 2,
+    "figure_caption": "Figure 1: Map of Gallop Extension"
+  },
+  {
+    "id": "P1_Q2_b_i",
+    "paper": "P1",
+    "question_no": "2",
+    "part_label": "b(i)",
+    "text": "Explain two environmental impacts of tourism at the Painted Rocks.",
+    "marks": 4,
+    "figure_caption": "Figure 3: Photos of Painted Rocks"
+  },
+  {
+    "id": "P1_Q3_b",
+    "paper": "P1",
+    "question_no": "3",
+    "part_label": "b",
+    "text": "To what extent do you consider international agreements effective in reducing climate change?",
+    "marks": 9,
+    "figure_caption": "Figure 5: Climate risk map"
+  }
+]

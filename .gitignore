@@ -1,0 +1,12 @@
+# OS artifacts
+.DS_Store
+
+# Local Git metadata (alternative to .git due to permissions)
+.git_local/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Very large source data (kept locally to avoid GitHub's 100MB limit)
+section-1-question-1/codes/data/CEASalespersonsPropertyTransactionRecordsresidential.csv
